@@ -1,0 +1,26 @@
+{
+  "name": "students",
+  "schema": [
+    [
+      "id",
+      "int"
+    ],
+    [
+      "name",
+      "text"
+    ],
+    [
+      "age",
+      "int"
+    ]
+  ],
+  "primary_key": "id",
+  "secondary_indexes": [
+    "age",
+    "name"
+  ],
+  "index_names": {
+    "age": "idx_age",
+    "name": "idx_name"
+  }
+}
